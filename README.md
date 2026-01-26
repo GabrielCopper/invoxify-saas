@@ -2,7 +2,7 @@
 
 **Simplify Your Invoicing**
 
-Invoxify is a free, web-based invoice management tool built by Ainbae that helps you create, send, and track invoices effortlessly. Whether you're a freelancer or a small business owner, Invoxify streamlines your invoicing process with professional PDF invoice generation, automated email integration, payment reminders, draft saving, and revenue analytics.
+Invoxify is a free, web-based invoice management tool that helps you create, send, and track invoices effortlessly. Whether you're a freelancer or a small business owner, Invoxify streamlines your invoicing process with professional PDF invoice generation, automated email integration, payment reminders, draft saving, and revenue analytics.
 
 ## Table of Contents
 

@@ -140,21 +140,3 @@ Once running, you can:
 ## Built With
 
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![ShadcnUI](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white) ![MagicUI](https://img.shields.io/badge/Magic%2Fui-CC83DF?style=for-the-badge&logo=magicui.design&logoColor=white) ![Mailtrap](https://img.shields.io/badge/Mailtrap-22D172?style=for-the-badge&logo=mailtrap&logoColor=white) ![Neon](https://img.shields.io/badge/neon-00DB9A?style=for-the-badge&logo=neontech&logoColor=white)
-
-## Contributing
-
-Contributions are welcome! If you'd like to contribute to Invoxify, please fork the repository and create a pull request. For major changes, please open an issue first to discuss what you would like to change.
-
-See the [CONTRIBUTING.md](CONTRIBUTING.md) file for more details.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-For support or inquiries, please contact us at [info@ainbae.com](mailto:info@ainbae.com).
-
----
-
-_Invoxify is a product by [Ainbae](https://www.ainbae.com/) – making invoicing simple so you can focus on growing your business!_
